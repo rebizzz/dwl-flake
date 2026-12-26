@@ -2,18 +2,16 @@
   "accessnthmon": {
     "default": {
       "main": null,
-      "stable": "accessnthmon.patch"
+      "stable": null
     },
     "description": "Port of dwm's accessnthmon. Adds functions to tag and focus monitor by index.",
     "files": {
       "accessnthmon.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
-        "fuzzy": {
-          "stable": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2024-05-10"
@@ -23,12 +21,12 @@
   },
   "alwayscenter": {
     "default": {
-      "main": "alwayscenter.patch",
-      "stable": "alwayscenter.patch"
+      "main": "alwayscenter-20261112-5f12a5c.patch",
+      "stable": "alwayscenter-20261112-5f12a5c.patch"
     },
     "description": "Automatically center floating windows.",
     "files": {
-      "alwayscenter.patch": {
+      "alwayscenter-20261112-5f12a5c.patch": {
         "applies": {
           "main": true,
           "stable": true
@@ -36,61 +34,82 @@
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "2026-01-15"
+        "target": "main 20261112 5f12a5c"
+      }
+    },
+    "requires": null
+  },
+  "alwaysontop": {
+    "default": {
+      "main": null,
+      "stable": "alwaysontop-20260917-1dae5ba.patch"
+    },
+    "description": null,
+    "files": {
+      "alwaysontop-20260917-1dae5ba.patch": {
+        "applies": {
+          "main": false,
+          "stable": true
+        },
+        "fuzzy": {},
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "main 20260917 1dae5ba"
       }
     },
     "requires": null
   },
   "animation": {
     "default": {
-      "main": "animation-e203845.patch",
-      "stable": null
+      "main": null,
+      "stable": "animation-0.9.patch"
     },
     "description": "Add simple animation support with a [cubic-bezier](https://en.wikipedia.org/wiki/B%C3%A9zier_curve) curve.",
     "files": {
       "animation-0.9.patch": {
         "applies": {
-          "main": true,
-          "stable": false
-        },
-        "fuzzy": {
-          "main": true
-        },
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "animation-0.9.patch"
-      },
-      "animation-e203845.patch": {
-        "applies": {
-          "main": true,
-          "stable": false
+          "main": false,
+          "stable": true
         },
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "animation-e203845.patch"
+        "target": "0.9"
+      },
+      "animation-20260929-e203845.patch": {
+        "applies": {
+          "main": false,
+          "stable": true
+        },
+        "fuzzy": {
+          "stable": true
+        },
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "main 20260929 e203845"
       }
     },
     "requires": null
   },
   "attachbottom": {
     "default": {
-      "main": "attachbottom.patch",
-      "stable": "attachbottom.patch"
+      "main": "attachbottom-20240516-11baacb.patch",
+      "stable": "attachbottom-20240516-11baacb.patch"
     },
     "description": "Newly created windows are placed at the bottom of the client tile stack.",
     "files": {
-      "attachbottom.patch": {
+      "attachbottom-20240516-11baacb.patch": {
         "applies": {
           "main": true,
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "main": true,
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "2024-05-16"
+        "target": "main 20240516 11baacb"
       }
     },
     "requires": null
@@ -108,7 +127,8 @@
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "main": true,
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -130,7 +150,8 @@
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "main": true,
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -141,46 +162,22 @@
   },
   "autostart": {
     "default": {
-      "main": "autostart_main-5fd19fe.patch",
-      "stable": "autostart_0.8.patch"
+      "main": "autostart-20261115-5f12a5c.patch",
+      "stable": null
     },
     "description": "Allow dwl to execute commands from autostart array in your config.h file. And when you exit dwl all processes from autostart array will be killed.",
     "files": {
-      "autostart_0.8.patch": {
+      "autostart-20261115-5f12a5c.patch": {
         "applies": {
           "main": true,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {
           "main": true
         },
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "autostart_0.8.patch"
-      },
-      "autostart_main-5fd19fe.patch": {
-        "applies": {
-          "main": true,
-          "stable": true
-        },
-        "fuzzy": {
-          "stable": true
-        },
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "autostart_main-5fd19fe"
-      },
-      "autostart_wlroots-next-f4249db.patch": {
-        "applies": {
-          "main": true,
-          "stable": true
-        },
-        "fuzzy": {
-          "main": true
-        },
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "autostart_wlroots-next-f4249db.patch"
+        "target": "main 20261115 5f12a5c"
       }
     },
     "requires": null
@@ -188,7 +185,7 @@
   "bar": {
     "default": {
       "main": null,
-      "stable": "bar.patch"
+      "stable": "bar-0.9.patch"
     },
     "description": "Add a bar identical to dwm's bar.",
     "files": {
@@ -220,7 +217,7 @@
         ],
         "target": "0.7"
       },
-      "bar.patch": {
+      "bar-0.9.patch": {
         "applies": {
           "main": false,
           "stable": true
@@ -232,7 +229,7 @@
           "libdrm",
           "pixman-1"
         ],
-        "target": "main 2026-01-05"
+        "target": "0.9"
       }
     },
     "requires": null
@@ -260,11 +257,11 @@
   "bar-awesomebar": {
     "default": {
       "main": null,
-      "stable": "bar-awesomebar.patch"
+      "stable": "awesomebar-0.9.patch"
     },
     "description": "Based on the corresponding `dwm` patch, this patch implements the AwesomeWM-style bar for `dwl`.",
     "files": {
-      "bar-awesomebar.patch": {
+      "awesomebar-0.9.patch": {
         "applies": {
           "main": false,
           "stable": true
@@ -274,10 +271,96 @@
           "stable": true
         },
         "pkgConfig": [],
-        "target": "main 2026-08-03"
+        "target": "0.9"
       }
     },
     "requires": "bar"
+  },
+  "bar-border": {
+    "default": {
+      "main": null,
+      "stable": null
+    },
+    "description": "Add a border around the [bar](https://codeberg.org/dwl/dwl-patches/wiki/bar) similar to how a client is given a border.",
+    "files": {
+      "bar-border-0.7.patch": {
+        "applies": {
+          "main": false,
+          "stable": false
+        },
+        "fuzzy": {},
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "0.7"
+      }
+    },
+    "requires": null
+  },
+  "bar-colors": {
+    "default": {
+      "main": null,
+      "stable": "bar-colors-0.9.patch"
+    },
+    "description": "Add support for colored status text to the bar (from the bar patch). Text can be colored in the same manner as with dwlb, namely by wrapping it between `^fg(color)` and `^fg()` or `^bg(color)` and `^bg()`, where `color` is a 6-digit hexadecimal value.",
+    "files": {
+      "bar-colors-0.9.patch": {
+        "applies": {
+          "main": false,
+          "stable": true
+        },
+        "fuzzy": {},
+        "needsRequired": {
+          "stable": true
+        },
+        "pkgConfig": [],
+        "target": "0.9"
+      }
+    },
+    "requires": "bar"
+  },
+  "bar-config": {
+    "default": {
+      "main": null,
+      "stable": "bar-config-20251024-661e1ee.patch"
+    },
+    "description": "This patch **requires** the dwl [barconfig](https://codeberg.org/dwl/dwl-patches/src/branch/main/patches/bar) patch be applied first! The barconfig patch provides configuration for the dwl bar via the variable\n`barlayout`. This determines which of the elements listed below to\ndisplay on the bar and in which order:",
+    "files": {
+      "bar-config-20251024-661e1ee.patch": {
+        "applies": {
+          "main": false,
+          "stable": true
+        },
+        "fuzzy": {
+          "stable": true
+        },
+        "needsRequired": {
+          "stable": true
+        },
+        "pkgConfig": [],
+        "target": "main 20251024 661e1ee"
+      }
+    },
+    "requires": "bar"
+  },
+  "bar-listedtitle": {
+    "default": {
+      "main": null,
+      "stable": null
+    },
+    "description": "display all the title of clients evenly in the bar",
+    "files": {
+      "bar-listedtitle-0.9.patch": {
+        "applies": {
+          "main": false,
+          "stable": false
+        },
+        "fuzzy": {},
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "0.9"
+      }
+    },
+    "requires": null
   },
   "bar-modes": {
     "default": {
@@ -302,16 +385,38 @@
   "bar-notitle": {
     "default": {
       "main": null,
-      "stable": "bar-notitle.patch"
+      "stable": null
     },
     "description": "Add a `window_title` option to toggle showing window titles in the bar, similar to the DWM `notitle` patch.",
     "files": {
       "bar-notitle.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "0.7"
+      }
+    },
+    "requires": null
+  },
+  "bar-padding": {
+    "default": {
+      "main": null,
+      "stable": "bar-padding-0.7.patch"
+    },
+    "description": "Add vertical and horizontal space between the [bar](https://codeberg.org/dwl/dwl-patches/wiki/bar) and the edge of the screen.",
+    "files": {
+      "bar-padding-0.7.patch": {
+        "applies": {
+          "main": false,
+          "stable": true
+        },
+        "fuzzy": {
+          "stable": true
+        },
         "needsRequired": {
           "stable": true
         },
@@ -341,6 +446,28 @@
     },
     "requires": null
   },
+  "bar-statuspadding": {
+    "default": {
+      "main": null,
+      "stable": "bar-statuspadding-0.9.patch"
+    },
+    "description": "Add space on the left and on the right of the status text.",
+    "files": {
+      "bar-statuspadding-0.9.patch": {
+        "applies": {
+          "main": false,
+          "stable": true
+        },
+        "fuzzy": {},
+        "needsRequired": {
+          "stable": true
+        },
+        "pkgConfig": [],
+        "target": "0.9"
+      }
+    },
+    "requires": "bar"
+  },
   "bar-systray": {
     "default": {
       "main": null,
@@ -365,14 +492,14 @@
     },
     "requires": null
   },
-  "barborder": {
+  "bar-truecenteredtitle": {
     "default": {
       "main": null,
-      "stable": "barborder.patch"
+      "stable": "bar-truecenteredtitle-0.7.patch"
     },
-    "description": "Add a border around the [bar](/dwl/dwl-patches/wiki/bar) similar to how a client is given a border.",
+    "description": "A homegrown port of dwm's _truecenteredtitle_ patch, with the addition of a config option to toggle its effects.\nRequires the [bar patch](https://codeberg.org/dwl/dwl-patches/src/branch/main/patches/bar) to be applied beforehand.",
     "files": {
-      "barborder.patch": {
+      "bar-truecenteredtitle-0.7.patch": {
         "applies": {
           "main": false,
           "stable": true
@@ -385,96 +512,6 @@
         },
         "pkgConfig": [],
         "target": "0.7"
-      }
-    },
-    "requires": "bar"
-  },
-  "barcolors": {
-    "default": {
-      "main": null,
-      "stable": "barcolors.patch"
-    },
-    "description": "Add support for colored status text to the [bar](/dwl/dwl-patches/src/branch/main/patches/bar). Text can be colored in the same manner as with dwlb, namely by wrapping it between `^fg(color)` and `^fg()` or `^bg(color)` and `^bg()`, where `color` is a 6-digit hexadecimal value.",
-    "files": {
-      "barcolors.patch": {
-        "applies": {
-          "main": false,
-          "stable": true
-        },
-        "fuzzy": {
-          "stable": true
-        },
-        "needsRequired": {
-          "stable": true
-        },
-        "pkgConfig": [],
-        "target": "0.7"
-      }
-    },
-    "requires": "bar"
-  },
-  "barconfig": {
-    "default": {
-      "main": null,
-      "stable": "barconfig.patch"
-    },
-    "description": "This patch **requires** the dwl [barconfig](https://codeberg.org/dwl/dwl-patches/src/branch/main/patches/bar) patch be applied first! The barconfig patch provides configuration for the dwl bar via the variable\n`barlayout`. This determines which of the elements listed below to\ndisplay on the bar and in which order:",
-    "files": {
-      "barconfig.patch": {
-        "applies": {
-          "main": false,
-          "stable": true
-        },
-        "fuzzy": {},
-        "needsRequired": {
-          "stable": true
-        },
-        "pkgConfig": [],
-        "target": "main 2025-10-24"
-      }
-    },
-    "requires": "bar"
-  },
-  "barpadding": {
-    "default": {
-      "main": null,
-      "stable": "barpadding.patch"
-    },
-    "description": "Add vertical and horizontal space between the [bar](/dwl/dwl-patches/wiki/bar) and the edge of the screen.",
-    "files": {
-      "barpadding.patch": {
-        "applies": {
-          "main": false,
-          "stable": true
-        },
-        "fuzzy": {},
-        "needsRequired": {
-          "stable": true
-        },
-        "pkgConfig": [],
-        "target": "0.7"
-      }
-    },
-    "requires": "bar"
-  },
-  "bartruecenteredtitle": {
-    "default": {
-      "main": null,
-      "stable": "bartruecenteredtitle.patch"
-    },
-    "description": "A homegrown port of dwm's _truecenteredtitle_ patch, with the addition of a config option to toggle its effects.<br>Requires [the bar patch](https://codeberg.org/dwl/dwl-patches/src/branch/main/patches/bar) to be applied beforehand.",
-    "files": {
-      "bartruecenteredtitle.patch": {
-        "applies": {
-          "main": false,
-          "stable": true
-        },
-        "fuzzy": {},
-        "needsRequired": {
-          "stable": true
-        },
-        "pkgConfig": [],
-        "target": "v0.7/v0.6"
       }
     },
     "requires": "bar"
@@ -501,14 +538,14 @@
   },
   "blur": {
     "default": {
-      "main": "blur.patch",
+      "main": null,
       "stable": null
     },
     "description": "Blur implemented using scenefx",
     "files": {
       "blur.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": false
         },
         "fuzzy": {},
@@ -558,18 +595,16 @@
   "borders": {
     "default": {
       "main": null,
-      "stable": "borders.patch"
+      "stable": null
     },
     "description": "Adds 2 more borders to each side (top, bottom, left, right) of every window.",
     "files": {
       "borders.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
-        "fuzzy": {
-          "stable": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2024-06-04"
@@ -600,11 +635,21 @@
   "btrtile": {
     "default": {
       "main": null,
-      "stable": "btrtile-v0.8-gaps.patch"
+      "stable": "btrtile-gaps-v0.9.patch"
     },
     "description": "# btrtile - A Focus-Driven Tiling Layout",
     "files": {
       "btrtile-gaps-v0.9.patch": {
+        "applies": {
+          "main": false,
+          "stable": true
+        },
+        "fuzzy": {},
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "btrtile-0.9 WITH gaps"
+      },
+      "btrtile-main-12a5856-gaps.patch": {
         "applies": {
           "main": false,
           "stable": false
@@ -612,12 +657,22 @@
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "btrtile-0.9 WITH gaps"
+        "target": null
+      },
+      "btrtile-main-12a5856.patch": {
+        "applies": {
+          "main": false,
+          "stable": false
+        },
+        "fuzzy": {},
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": null
       },
       "btrtile-v0.8-gaps.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -627,7 +682,7 @@
       "btrtile-v0.8.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -637,7 +692,7 @@
       "btrtile-v0.9.patch": {
         "applies": {
           "main": false,
-          "stable": false
+          "stable": true
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -650,18 +705,16 @@
   "buttonbystate": {
     "default": {
       "main": null,
-      "stable": "buttonbystate.patch"
+      "stable": null
     },
     "description": "Adds \"state\" (`enum wlr_button_state`) to configure a button action on either press or release.\nThis basically enables release to be used for button actions.",
     "files": {
       "buttonbystate.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
-        "fuzzy": {
-          "stable": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2024-04-06"
@@ -669,30 +722,10 @@
     },
     "requires": null
   },
-  "center-terminal": {
-    "default": {
-      "main": "center-terminal.patch",
-      "stable": null
-    },
-    "description": "Add a keybinding that toggles centering the terminally horizontally when\nit's the only window, while still tiling multiple windows.",
-    "files": {
-      "center-terminal.patch": {
-        "applies": {
-          "main": true,
-          "stable": false
-        },
-        "fuzzy": {},
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "2026-09-16"
-      }
-    },
-    "requires": null
-  },
   "centeredmaster": {
     "default": {
       "main": null,
-      "stable": "centeredmaster-0.8.patch"
+      "stable": null
     },
     "description": "This is a port of centeredmaster patch for dwm: <https://dwm.suckless.org/patches/centeredmaster>",
     "files": {
@@ -709,7 +742,7 @@
       "centeredmaster-0.8.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -791,14 +824,14 @@
   },
   "chainkeys": {
     "default": {
-      "main": "chainkeys.patch",
+      "main": null,
       "stable": null
     },
     "description": "Implements chained keybindings (like the dwm\n[keychain](https://dwm.suckless.org/patches/keychain/) patch).",
     "files": {
       "chainkeys.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": false
         },
         "fuzzy": {},
@@ -842,19 +875,19 @@
   "client-opacity-focus": {
     "default": {
       "main": null,
-      "stable": null
+      "stable": "client-opacity-focus.patch"
     },
     "description": "This patch is based on the\n[client-opacity](https://codeberg.org/dwl/dwl-patches/raw/branch/main/patches/client-opacity/client-opacity.patch)\npatch. This patch adds differing opacity levels depending upon whether the client is focused or not.",
     "files": {
       "client-opacity-focus.patch": {
         "applies": {
           "main": false,
-          "stable": false
+          "stable": true
         },
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "2026-04-27"
+        "target": "2026-11-23"
       }
     },
     "requires": null
@@ -862,18 +895,16 @@
   "color_manager": {
     "default": {
       "main": null,
-      "stable": "color_manager.patch"
+      "stable": null
     },
     "description": "Adds simple support for color management using `wp_color_manager_v1`.",
     "files": {
       "color_manager.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
-        "fuzzy": {
-          "stable": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [
           "libdrm"
@@ -906,14 +937,14 @@
   "controlled_fullscreen": {
     "default": {
       "main": null,
-      "stable": "controlled_fullscreen.patch"
+      "stable": null
     },
     "description": "\tThis patch allows a window to adjust its layout as if it was fullscreen, but it won't change its size and position, and it will stays under the control of dwl. For example a video on a browser can occupy the whole space reserved to the window, but we can still resize it and move it and see the status bar. ",
     "files": {
       "controlled_fullscreen.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -923,7 +954,7 @@
       "controlled_fullscreen_2025_10_08.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -933,7 +964,7 @@
       "controlled_fullscreen_2025_11_13.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -997,8 +1028,8 @@
   },
   "customfloat": {
     "default": {
-      "main": "customfloat_main-5fd19fe.patch",
-      "stable": "customfloat_0.8.patch"
+      "main": "customfloat_main-5f12a5c.patch",
+      "stable": "customfloat_main-5f12a5c.patch"
     },
     "description": "Rules for floating windows support default x, y, width, height. Defaults to the center of the screen and the client size.",
     "files": {
@@ -1007,30 +1038,24 @@
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "main": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
         "target": "customfloat_0.8"
       },
-      "customfloat_main-5fd19fe.patch": {
+      "customfloat_main-5f12a5c.patch": {
         "applies": {
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "customfloat_main-5fd19fe"
-      },
-      "customfloat_wlroots-next-f4249db.patch": {
-        "applies": {
-          "main": true,
+        "fuzzy": {
           "stable": true
         },
-        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "customfloat_wlroots-next-f4249db"
+        "target": "customfloat_main-5f12a5c"
       }
     },
     "requires": null
@@ -1047,7 +1072,9 @@
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "main": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
         "target": "v0.8"
@@ -1057,8 +1084,8 @@
   },
   "dim-unfocused": {
     "default": {
-      "main": "dim-unfocused-20260927.patch",
-      "stable": "dim-unfocused-20260310.patch"
+      "main": null,
+      "stable": null
     },
     "description": "Implements dimming of clients which are unfocused.",
     "files": {
@@ -1115,7 +1142,7 @@
       "dim-unfocused-20260310.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -1124,7 +1151,7 @@
       },
       "dim-unfocused-20260927.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": false
         },
         "fuzzy": {},
@@ -1178,7 +1205,7 @@
   "dragmfact": {
     "default": {
       "main": "dragmfact.patch",
-      "stable": "dragmfact.patch"
+      "stable": "dragmfact-v0.9.patch"
     },
     "description": "Change mfact by dragging the mouse.",
     "files": {
@@ -1214,7 +1241,7 @@
           "stable": true
         },
         "fuzzy": {
-          "stable": true
+          "main": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -1259,18 +1286,16 @@
   "drm_lease": {
     "default": {
       "main": null,
-      "stable": "drm_lease.patch"
+      "stable": null
     },
     "description": "Adds support for drm-lease-v1 for embedded displays such as VR headsets",
     "files": {
       "drm_lease.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
-        "fuzzy": {
-          "stable": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "main 2026-02-25"
@@ -1300,8 +1325,8 @@
   },
   "en-keycodes": {
     "default": {
-      "main": null,
-      "stable": "en-keycodes-0.8.patch"
+      "main": "en-keycodes-0.9.patch",
+      "stable": "en-keycodes-0.9.patch"
     },
     "description": "Always use the English keymap to get keycodes, so key bindings work even when using a non-English keyboard layout.",
     "files": {
@@ -1318,12 +1343,24 @@
       "en-keycodes-0.8.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "0.8"
+      },
+      "en-keycodes-0.9.patch": {
+        "applies": {
+          "main": true,
+          "stable": true
+        },
+        "fuzzy": {
+          "main": true
+        },
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "0.9"
       }
     },
     "requires": null
@@ -1331,18 +1368,16 @@
   "envcfg": {
     "default": {
       "main": null,
-      "stable": "envcfg.patch"
+      "stable": null
     },
     "description": "Input device configuration (click method, tap-and-drag, acceleration, etc), border size and colors via environment variables.",
     "files": {
       "envcfg.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
-        "fuzzy": {
-          "stable": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2024-02-11"
@@ -1357,7 +1392,7 @@
     },
     "description": null,
     "files": {
-      "extrabar.patch": {
+      "extrabar-20260313.patch": {
         "applies": {
           "main": false,
           "stable": false
@@ -1365,7 +1400,17 @@
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": null
+        "target": "2026-03-13"
+      },
+      "extrabar-20261014.patch": {
+        "applies": {
+          "main": false,
+          "stable": false
+        },
+        "fuzzy": {},
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "2026-10-14"
       }
     },
     "requires": null
@@ -1392,14 +1437,14 @@
   },
   "fallback": {
     "default": {
-      "main": "fallback.patch",
+      "main": null,
       "stable": "fallback.patch"
     },
     "description": "Tries a different display mode if the preferred mode doesn't work.",
     "files": {
       "fallback.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
         "fuzzy": {},
@@ -1412,7 +1457,7 @@
   },
   "focusdir": {
     "default": {
-      "main": "focusdir-wlroots-next-4fd683c.patch",
+      "main": "focusdir-0.9.patch",
       "stable": "focusdir-0.9.patch"
     },
     "description": "Focus the window to the left, right, above or below the current focused window",
@@ -1423,8 +1468,7 @@
           "stable": true
         },
         "fuzzy": {
-          "main": true,
-          "stable": true
+          "main": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -1436,6 +1480,7 @@
           "stable": true
         },
         "fuzzy": {
+          "main": true,
           "stable": true
         },
         "needsRequired": {},
@@ -1488,7 +1533,8 @@
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "main": true,
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -1499,38 +1545,58 @@
   },
   "foreign-toplevel-management": {
     "default": {
-      "main": null,
+      "main": "foreign-toplevel-management.patch",
       "stable": null
     },
     "description": "Implement `foreign-toplevel-management`, it add handlers for activate, close, fullscreen and destroy request events, it's missing minimize and maximize request handlers.",
     "files": {
       "foreign-toplevel-management.patch": {
         "applies": {
-          "main": false,
+          "main": true,
           "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "2024-05-02"
+        "target": "2026-12-05"
+      }
+    },
+    "requires": null
+  },
+  "fullscreen-inhibits-idle": {
+    "default": {
+      "main": null,
+      "stable": "fullscreen-inhibits-idle-0.9.patch"
+    },
+    "description": "Adds an option to inhibit idle when a window is in fullscreen mode and visible.",
+    "files": {
+      "fullscreen-inhibits-idle-0.9.patch": {
+        "applies": {
+          "main": false,
+          "stable": true
+        },
+        "fuzzy": {},
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "0.9"
       }
     },
     "requires": null
   },
   "fullscreenadaptivesync": {
     "default": {
-      "main": "fullscreenadaptivesync-v0.8.patch",
-      "stable": "fullscreenadaptivesync-v0.8.patch"
+      "main": null,
+      "stable": "fullscreenadaptivesync-v0.9.patch"
     },
     "description": "# fullscreenadaptivesync - Enables adaptive sync/VRR when a client is fullscreen.",
     "files": {
       "fullscreenadaptivesync-v0.8.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -1538,13 +1604,10 @@
       },
       "fullscreenadaptivesync-v0.9.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
-        "fuzzy": {
-          "main": true,
-          "stable": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "fullscreenadaptivesync-v0.9"
@@ -1555,14 +1618,14 @@
   "gamepad-bindings": {
     "default": {
       "main": null,
-      "stable": "gamepad-bindings.patch"
+      "stable": null
     },
     "description": "Gamepad bindings to dwl. Press `LB + RB` toggle gamepad bindings.",
     "files": {
       "gamepad-bindings.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -1627,7 +1690,9 @@
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "main": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
         "target": "v0.8"
@@ -1637,7 +1702,9 @@
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "main": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2026-09-27"
@@ -1668,7 +1735,7 @@
   "genericgaps": {
     "default": {
       "main": null,
-      "stable": "genericgaps.patch"
+      "stable": null
     },
     "description": "This patch adds gaps around windows and works with any layout (the layout code\ndoes not need to know about the gaps). This patch is a modified version of\n[vanitygaps][vanitygaps] patch.",
     "files": {
@@ -1685,7 +1752,7 @@
       "genericgaps.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -1698,18 +1765,16 @@
   "globalkey": {
     "default": {
       "main": null,
-      "stable": "globalkey.patch"
+      "stable": null
     },
     "description": "This patch adds the ability to pass keys that are specified in the config header globally, similar to Hyprland's approach.\nThis might deal with Wayland's lack of global shortcuts.",
     "files": {
       "globalkey.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
-        "fuzzy": {
-          "stable": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2024-06-08"
@@ -1789,7 +1854,9 @@
           "main": false,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "stable": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
         "target": "hide-behind-monocle-0.8.patch"
@@ -1810,14 +1877,14 @@
   "hide-cursor-when-typing": {
     "default": {
       "main": null,
-      "stable": "hide-cursor-when-typing.patch"
+      "stable": null
     },
     "description": "Hide the mouse cursor when you start typing, and restore it again when the\nmouse cursor moves or a mouse button is pressed, just like\n[xbanish](https://github.com/jcs/xbanish).",
     "files": {
       "hide-cursor-when-typing.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -1932,7 +1999,8 @@
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "main": true,
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -1944,7 +2012,7 @@
   "ipc": {
     "default": {
       "main": null,
-      "stable": null
+      "stable": "ipc.patch"
     },
     "description": "Largely based on [raphi](https://sr.ht/~raphi/)'s [somebar](https://sr.ht/~raphi/somebar/), this patch provides an ipc for wayland clients to get and set dwl state. The ipc is intended for status bars, but can also be scripted with tools like [dwlmsg](https://codeberg.org/julmajustus/dwlmsg).",
     "files": {
@@ -1961,7 +2029,7 @@
       "ipc.patch": {
         "applies": {
           "main": false,
-          "stable": false
+          "stable": true
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -1984,7 +2052,7 @@
   "kblayout": {
     "default": {
       "main": null,
-      "stable": "kblayout-0.8.patch"
+      "stable": null
     },
     "description": "This patch adds per-client keyboard layout and ability to send current\nkeyboard layout information to a status bar.",
     "files": {
@@ -2001,7 +2069,7 @@
       "kblayout-0.8.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -2121,6 +2189,15 @@
     },
     "requires": null
   },
+  "linux-keycodes": {
+    "default": {
+      "main": null,
+      "stable": null
+    },
+    "description": "Lift yourself from accursed case and layout dependent keysyms by using raw linux keycodes from #include <linux/input-event-codes.h>.",
+    "files": {},
+    "requires": null
+  },
   "lock-size": {
     "default": {
       "main": "lock-size.patch",
@@ -2143,20 +2220,42 @@
   },
   "lockedkeys": {
     "default": {
-      "main": null,
-      "stable": "lockedkeys.patch"
+      "main": "lockedkeys-0.9.patch",
+      "stable": "lockedkeys-0.9.patch"
     },
     "description": "This patch allows you to add keybindings to the lockscreen.",
     "files": {
-      "lockedkeys.patch": {
+      "lockedkeys-0.9.patch": {
         "applies": {
-          "main": false,
+          "main": true,
+          "stable": true
+        },
+        "fuzzy": {
+          "main": true
+        },
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "0.9"
+      }
+    },
+    "requires": null
+  },
+  "master-right": {
+    "default": {
+      "main": "master-right-0.9.patch",
+      "stable": "master-right-0.9.patch"
+    },
+    "description": "Show the master area to the right in the tile layout.",
+    "files": {
+      "master-right-0.9.patch": {
+        "applies": {
+          "main": true,
           "stable": true
         },
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "2024-04-11"
+        "target": "0.9"
       }
     },
     "requires": null
@@ -2214,7 +2313,8 @@
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "main": true,
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -2276,18 +2376,16 @@
   "modes": {
     "default": {
       "main": null,
-      "stable": "modes.patch"
+      "stable": null
     },
     "description": "Implement  modes, that way each mapping is associated with a mode and is only active while in that mode, default mode is `NORMAL`",
     "files": {
       "modes-0.5.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
-        "fuzzy": {
-          "stable": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "v0.5"
@@ -2295,7 +2393,7 @@
       "modes.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -2307,14 +2405,14 @@
   },
   "monitorconfig": {
     "default": {
-      "main": "monitorconfig-0.8.patch",
-      "stable": "monitorconfig-0.8.patch"
+      "main": null,
+      "stable": "monitorconfig-0.9.patch"
     },
     "description": "Allows more monitor configuration in config.h",
     "files": {
       "monitorconfig-0.8.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
         "fuzzy": {},
@@ -2324,7 +2422,7 @@
       },
       "monitorconfig-0.9.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
         "fuzzy": {},
@@ -2332,9 +2430,19 @@
         "pkgConfig": [],
         "target": "0.9"
       },
+      "monitorconfig-main-5f12a5c.patch": {
+        "applies": {
+          "main": false,
+          "stable": false
+        },
+        "fuzzy": {},
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "main-5f12a5c"
+      },
       "monitorconfig-wlroots-next-f4249db.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
         "fuzzy": {},
@@ -2398,7 +2506,8 @@
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "main": true,
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -2429,7 +2538,9 @@
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "main": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
         "target": "0.8"
@@ -2440,14 +2551,14 @@
   "namedscratchpads": {
     "default": {
       "main": null,
-      "stable": "namedscratchpads-0.8.patch"
+      "stable": null
     },
     "description": "Allows for the creation of multiple scratchpad windows, each assigned to a different keybinding. In simple terms, it enables 'run or raise' functionality",
     "files": {
       "namedscratchpads-0.8.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -2507,42 +2618,56 @@
     },
     "requires": null
   },
+  "notifykblayout": {
+    "default": {
+      "main": "notifykblayout-0.9.patch",
+      "stable": "notifykblayout-0.9.patch"
+    },
+    "description": "This patch adds the ability to send current keyboard layout information to a\nstatus bar.",
+    "files": {
+      "notifykblayout-0.9.patch": {
+        "applies": {
+          "main": true,
+          "stable": true
+        },
+        "fuzzy": {
+          "main": true
+        },
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "0.9"
+      }
+    },
+    "requires": null
+  },
   "numlock-capslock": {
     "default": {
       "main": null,
-      "stable": "numlock-capslock_0.8.patch"
+      "stable": "numlock-capslock-0.8.patch"
     },
     "description": "Allows activating numlock or capslock at startup.",
     "files": {
-      "numlock-capslock_0.8.patch": {
+      "numlock-capslock-0.8.patch": {
         "applies": {
           "main": false,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "stable": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "numlock-capslock_0.8.patch"
+        "target": "0.8"
       },
-      "numlock-capslock_main-5fd19fe.patch": {
+      "numlock-capslock-20261115-5f12a5c.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "numlock-capslock_main-5fd19fe.patch"
-      },
-      "numlock-capslock_wlroots-next-f4249db.patch": {
-        "applies": {
-          "main": false,
-          "stable": true
-        },
-        "fuzzy": {},
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "numlock-capslock_wlroots-next-f4249db.patch"
+        "target": "main 20261115 5f12a5c"
       }
     },
     "requires": null
@@ -2590,7 +2715,7 @@
   "perinputconfig": {
     "default": {
       "main": "perinputconfig-pointer.patch",
-      "stable": "perinputconfig-keyboard.patch"
+      "stable": "perinputconfig-pointer.patch"
     },
     "description": "Replace the singular keyboard and pointer input configuration with an array allowing to set different variables matching by name.",
     "files": {
@@ -2607,7 +2732,7 @@
       "perinputconfig-keyboard.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -2619,7 +2744,9 @@
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "main": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2025-11-19 (pointer)"
@@ -2639,14 +2766,14 @@
   },
   "pertag": {
     "default": {
-      "main": null,
-      "stable": "pertag.patch"
+      "main": "pertag-20261215-666a0c4.patch",
+      "stable": "pertag-20261215-666a0c4.patch"
     },
     "description": "Makes layout, mwfact and nmaster individual for every tag.",
     "files": {
-      "pertag.patch": {
+      "pertag-20261215-666a0c4.patch": {
         "applies": {
-          "main": false,
+          "main": true,
           "stable": true
         },
         "fuzzy": {
@@ -2654,21 +2781,21 @@
         },
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "v0.6"
+        "target": "main 20261215 666a0c4"
       }
     },
     "requires": null
   },
   "pointer-gestures-unstable-v1": {
     "default": {
-      "main": null,
-      "stable": "pointer-gestures-unstable-v1.patch"
+      "main": "pointer-gestures-unstable-v1-20261215-666a0c4.patch",
+      "stable": "pointer-gestures-unstable-v1-20261215-666a0c4.patch"
     },
     "description": "Forward the following events to client:\nswipe_begin, swipe_update, swipe_end, pinch_begin, pinch_update and pinch_end",
     "files": {
-      "pointer-gestures-unstable-v1.patch": {
+      "pointer-gestures-unstable-v1-20261215-666a0c4.patch": {
         "applies": {
-          "main": false,
+          "main": true,
           "stable": true
         },
         "fuzzy": {
@@ -2676,7 +2803,7 @@
         },
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "2024-07-12"
+        "target": "main 20261215 666a0c4"
       }
     },
     "requires": null
@@ -2684,7 +2811,7 @@
   "primaryselection": {
     "default": {
       "main": null,
-      "stable": "primaryselection.patch"
+      "stable": null
     },
     "description": "Adds a config option to disable/enable primary selection (middle-click paste).",
     "files": {
@@ -2701,7 +2828,7 @@
       "primaryselection.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -2714,14 +2841,14 @@
   "push": {
     "default": {
       "main": null,
-      "stable": "push.patch"
+      "stable": null
     },
     "description": "Adds functions `pushup` and `pushdown` to move windows within the tiling order.",
     "files": {
       "push-0.7.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -2731,7 +2858,7 @@
       "push.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -2793,7 +2920,9 @@
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "main": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2024-07-09"
@@ -2803,18 +2932,17 @@
   },
   "reorganizetags": {
     "default": {
-      "main": "reorganizetags.patch",
+      "main": null,
       "stable": "reorganizetags.patch"
     },
     "description": null,
     "files": {
       "reorganizetags-bar.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
         "fuzzy": {
-          "main": true,
           "stable": true
         },
         "needsRequired": {},
@@ -2823,7 +2951,7 @@
       },
       "reorganizetags.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
         "fuzzy": {},
@@ -2836,22 +2964,20 @@
   },
   "restore-monitor": {
     "default": {
-      "main": "restore-monitor.patch",
-      "stable": "restore-monitor.patch"
+      "main": null,
+      "stable": "restore-monitor-0.9.patch"
     },
-    "description": "Moves clients to their old output when it is reattached.",
+    "description": "Restores monitor settings and the position of clients when the same monitor is\nreattached.\nIf a client is moved, resized or its floating state is toggled in the meantime,\nthe client is no longer moved back to its old monitor position.",
     "files": {
-      "restore-monitor.patch": {
+      "restore-monitor-0.9.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
-        "fuzzy": {
-          "main": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "2026-06-20"
+        "target": "0.9"
       }
     },
     "requires": null
@@ -2868,7 +2994,9 @@
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "main": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2024-02-11"
@@ -2956,6 +3084,26 @@
     },
     "requires": null
   },
+  "scenefx": {
+    "default": {
+      "main": "scenefx-20261225-8991a5c.patch",
+      "stable": null
+    },
+    "description": "Implement rounded corners, shadows and blur with [scenefx](https://github.com/wlrfx/scenefx) 0.5.",
+    "files": {
+      "scenefx-20261225-8991a5c.patch": {
+        "applies": {
+          "main": true,
+          "stable": false
+        },
+        "fuzzy": {},
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "main 20261225 8991a5c"
+      }
+    },
+    "requires": null
+  },
   "setrule": {
     "default": {
       "main": "setrule-0.8.patch",
@@ -2979,7 +3127,8 @@
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "main": true,
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -3024,7 +3173,8 @@
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "main": true,
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -3036,7 +3186,8 @@
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "main": true,
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -3058,7 +3209,8 @@
           "stable": true
         },
         "fuzzy": {
-          "main": true
+          "main": true,
+          "stable": true
         },
         "needsRequired": {},
         "pkgConfig": [],
@@ -3069,15 +3221,15 @@
   },
   "simple_scratchpad": {
     "default": {
-      "main": "simple_scratchpad-v0.9.patch",
-      "stable": "simple_scratchpad-v0.8.patch"
+      "main": null,
+      "stable": "simple_scratchpad-v0.9.patch"
     },
     "description": "# simple_scratchpad - A very simple scratchpad utility.",
     "files": {
       "simple_scratchpad-v0.8.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -3086,8 +3238,8 @@
       },
       "simple_scratchpad-v0.9.patch": {
         "applies": {
-          "main": true,
-          "stable": false
+          "main": false,
+          "stable": true
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -3099,12 +3251,12 @@
   },
   "simpleborders": {
     "default": {
-      "main": "simpleborders_main-5fd19fe.patch",
-      "stable": "simpleborders_0.8.patch"
+      "main": "simpleborders-20261115-5f12a5c.patch",
+      "stable": "simpleborders-0.8.patch"
     },
-    "description": "Like smartborders. Don't put borders when there is only one window on the screen.",
+    "description": "No border when there is only one window visible on a given monitor.",
     "files": {
-      "simpleborders_0.8.patch": {
+      "simpleborders-0.8.patch": {
         "applies": {
           "main": true,
           "stable": true
@@ -3114,31 +3266,19 @@
         },
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "simpleborders_0.8.patch"
+        "target": "0.8"
       },
-      "simpleborders_main-5fd19fe.patch": {
+      "simpleborders-20261115-5f12a5c.patch": {
         "applies": {
           "main": true,
           "stable": true
         },
         "fuzzy": {
-          "main": true
-        },
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "simpleborders_main-5fd19fe.patch"
-      },
-      "simpleborders_wlroots-next-f4249db.patch": {
-        "applies": {
-          "main": true,
           "stable": true
         },
-        "fuzzy": {
-          "main": true
-        },
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "simpleborders_wlroots-next-f4249db.patch"
+        "target": "main 20261115 5f12a5c"
       }
     },
     "requires": null
@@ -3235,8 +3375,8 @@
   },
   "skipfocus": {
     "default": {
-      "main": "skipfocus-20260927.patch",
-      "stable": null
+      "main": null,
+      "stable": "skipfocus-20260927.patch"
     },
     "description": "Adds a rule-based ability to skip automatically focusing a window on creation. Expected use-case is for transient windows like notifications etc. The window can still be focused by mouse or keyboard movement.",
     "files": {
@@ -3262,8 +3402,8 @@
       },
       "skipfocus-20260927.patch": {
         "applies": {
-          "main": true,
-          "stable": false
+          "main": false,
+          "stable": true
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -3283,39 +3423,9 @@
     },
     "requires": null
   },
-  "smartborders": {
-    "default": {
-      "main": null,
-      "stable": "smartborders.patch"
-    },
-    "description": "The borders of a window aren't drawn when the window is the only tiling window\nin its tag OR if the window is in a monocle layout.",
-    "files": {
-      "smartborders-0.7.patch": {
-        "applies": {
-          "main": false,
-          "stable": false
-        },
-        "fuzzy": {},
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "smartborders-0.7.patch"
-      },
-      "smartborders.patch": {
-        "applies": {
-          "main": false,
-          "stable": true
-        },
-        "fuzzy": {},
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "main 2025-01-20"
-      }
-    },
-    "requires": null
-  },
   "snail": {
     "default": {
-      "main": "snail-0.8.patch",
+      "main": null,
       "stable": "snail-0.8.patch"
     },
     "description": "This layout is a scalable alternative to the \"tile\" and \"spiral\" layouts, optimized for wide monitors. Both the master area and the stack are \"spirals\", but windows in the master area are split horizontally as long as the master area has enough horizontal space, and the first window in the stack is split vertically unless the stack is wide.",
@@ -3332,7 +3442,7 @@
       },
       "snail-0.8.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
         "fuzzy": {},
@@ -3366,18 +3476,16 @@
   "spawninfo": {
     "default": {
       "main": null,
-      "stable": "spawninfo.patch"
+      "stable": null
     },
     "description": "This patch adds `spawninfo` function that is very similar to `spawn`, except it\nalso passes some information about the focused client via stdin.",
     "files": {
       "spawninfo.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
-        "fuzzy": {
-          "stable": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "0.7"
@@ -3457,7 +3565,9 @@
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "main": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2024-07-03"
@@ -3468,14 +3578,14 @@
   "sticky": {
     "default": {
       "main": null,
-      "stable": "sticky.patch"
+      "stable": null
     },
     "description": "Adds a toggleable function that makes a sticky client that is visible on all tags.",
     "files": {
       "sticky.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -3488,7 +3598,7 @@
   "swallow": {
     "default": {
       "main": null,
-      "stable": "swallow-0.8.patch"
+      "stable": null
     },
     "description": "This patch adds \"window swallowing\" to dwl.",
     "files": {
@@ -3505,7 +3615,7 @@
       "swallow-0.8.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -3554,15 +3664,30 @@
     },
     "description": "Swapfocus adds a new function on dwl: a shortcut to change the focus to the last focused window.\n - If the last focused window is in another tag, then the focus will change to that tag.\n - Alternatively: edit the patch and uncomment and comment out the lines instructed to keep the swapfocus shortcut from changing to another tag.",
     "files": {
+      "swapfocus-0.8.patch": {
+        "applies": {
+          "main": true,
+          "stable": true
+        },
+        "fuzzy": {
+          "main": true,
+          "stable": true
+        },
+        "needsRequired": {},
+        "pkgConfig": [],
+        "target": "v0.8"
+      },
       "swapfocus.patch": {
         "applies": {
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "stable": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "v0.8"
+        "target": "2026-10-25"
       }
     },
     "requires": null
@@ -3570,14 +3695,14 @@
   "swapmons": {
     "default": {
       "main": null,
-      "stable": "swapmons_v0.1.patch"
+      "stable": null
     },
     "description": "This patch is for dual-monitor setups (and can be extended for more monitors). It swaps the active client on Monitor-A with the active client on Monitor-B while preserving original tags of the swapped clients.",
     "files": {
       "swapmons_v0.1.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -3604,57 +3729,27 @@
         },
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "2026-09-16"
+        "target": "2026-11-05"
       }
     },
     "requires": null
   },
-  "systemd": {
+  "tablet+touch-input": {
     "default": {
-      "main": "systemd-0.7.patch",
-      "stable": "systemd-0.7.patch"
+      "main": "tablet+touch-input-20261115-5f12a5c.patch",
+      "stable": null
     },
-    "description": "This is a simple patch that runs `systemctl --user import-environment WAYLAND_DISPLAY DISPLAY`, and `systemctl --user start dwl-session.target` after Dwl initializes, and then `systemctl --user stop dwl-session.target` when Dwl quits. This allows you to handle graceful startup and shutdown of your graphical systemd services, with the proper environment variables set. This is similar to [uwsm](https://github.com/Vladimir-csp/uwsm?tab=readme-ov-file), but it integrates natively with your existing systemd user services, and doesn't have uwsm's runtime overhead.",
+    "description": "Adds touchscreen AND drawing tablet with cursor emulation functionality.",
     "files": {
-      "systemd-0.7.patch": {
+      "tablet+touch-input-20261115-5f12a5c.patch": {
         "applies": {
           "main": true,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "0.7"
-      }
-    },
-    "requires": null
-  },
-  "tablet-input": {
-    "default": {
-      "main": null,
-      "stable": "tablet-input-0.8.patch"
-    },
-    "description": "Implements wlr-tablet-v2 for drawing tablets with cursor emulation.\nInspired by @guyuming76's [branch](https://codeberg.org/guyuming76/dwl/commits/branch/graphic_tablet), with coding help from @Palanix and testing by @Thanatos.",
-    "files": {
-      "tablet-input-0.8.patch": {
-        "applies": {
-          "main": false,
-          "stable": true
-        },
-        "fuzzy": {},
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "tablet-input-0.8.patch"
-      },
-      "tablet-input-main-a2d03cf.patch": {
-        "applies": {
-          "main": false,
-          "stable": true
-        },
-        "fuzzy": {},
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "tablet-input-main-a2d03cf.patch"
+        "target": null
       }
     },
     "requires": null
@@ -3682,9 +3777,9 @@
   "tearing": {
     "default": {
       "main": null,
-      "stable": "tearing.patch"
+      "stable": null
     },
-    "description": "This patch adds support for tearing protocol. To get it working `export WLR_DRM_NO_ATOMIC=1` is probably required.\nSome apps would send ASYNC hint and tearing will \"just work\", otherwise it's possible to force specified clients to tear with a rule.",
+    "description": "This patch adds support for tearing protocol. To get it working `export WLR_DRM_NO_ATOMIC=1` is probably required.\nSome apps would send ASYNC hint and tearing will \"just work\", otherwise it's possible to force specified clients to tear with a rule.\nOr simply use a global tearing toggle function (2026-12-23).",
     "files": {
       "tearing-0.7.patch": {
         "applies": {
@@ -3701,11 +3796,9 @@
       "tearing.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
-        "fuzzy": {
-          "stable": true
-        },
+        "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2025-04-22"
@@ -3736,33 +3829,33 @@
   "tmux-borders": {
     "default": {
       "main": null,
-      "stable": null
+      "stable": "tmux-borders-0.9.patch"
     },
     "description": "This patch replaces the window borders of tiled windows with borders that are similar to those found in tmux. The result is that there are no more unnecessary borders along the monitor edges in tiled mode. Borders of floating windows are not affected.",
     "files": {
-      "tmux-borders-0.7.patch": {
+      "tmux-borders-0.9.patch": {
         "applies": {
           "main": false,
-          "stable": false
+          "stable": true
         },
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "0.7"
+        "target": "0.9"
       }
     },
     "requires": null
   },
   "toggle_constraints": {
     "default": {
-      "main": "toggle_constraints.patch",
+      "main": null,
       "stable": "toggle_constraints.patch"
     },
     "description": "Adds a function called togglepointerconstraints to turn pointer constraint enforcement on and off with a keybind. ",
     "files": {
       "toggle_constraints.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
         "fuzzy": {},
@@ -3776,7 +3869,7 @@
   "togglekblayoutandoptions": {
     "default": {
       "main": null,
-      "stable": "togglekblayoutandoptions-0.8.patch"
+      "stable": null
     },
     "description": "Switch between multiple keyboard layouts, variants, and options at runtime.\nSupports both assigning a specific keyboard to a shortcut and cycling through\nkeyboards.",
     "files": {
@@ -3793,62 +3886,12 @@
       "togglekblayoutandoptions-0.8.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
         "target": "0.8"
-      }
-    },
-    "requires": null
-  },
-  "touch-input": {
-    "default": {
-      "main": "touch-input-0.9.patch",
-      "stable": "touch-input-0.8-osu-ver.patch"
-    },
-    "description": "Adds touchscreen functionality.",
-    "files": {
-      "touch-input-0.8-osu-ver.patch": {
-        "applies": {
-          "main": false,
-          "stable": true
-        },
-        "fuzzy": {},
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "touch-input-0.8-osu-ver.patch"
-      },
-      "touch-input-0.8.patch": {
-        "applies": {
-          "main": false,
-          "stable": true
-        },
-        "fuzzy": {},
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "touch-input-0.8.patch"
-      },
-      "touch-input-0.9.patch": {
-        "applies": {
-          "main": true,
-          "stable": false
-        },
-        "fuzzy": {},
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "touch-input-0.9.patch"
-      },
-      "touch-input-wlroots-next-4fd683c.patch": {
-        "applies": {
-          "main": true,
-          "stable": false
-        },
-        "fuzzy": {},
-        "needsRequired": {},
-        "pkgConfig": [],
-        "target": "touch-input-wlroots-next-4fd683c.patch"
       }
     },
     "requires": null
@@ -3868,7 +3911,7 @@
         "fuzzy": {},
         "needsRequired": {},
         "pkgConfig": [],
-        "target": "2026-10-04"
+        "target": "2026-12-05"
       }
     },
     "requires": null
@@ -3896,7 +3939,7 @@
   "vanitygaps": {
     "default": {
       "main": null,
-      "stable": "vanitygaps-0.8.patch"
+      "stable": null
     },
     "description": "Adds (inner) gaps between client windows and (outer) gaps between windows and\nthe screen edge in a flexible manner.",
     "files": {
@@ -3913,7 +3956,7 @@
       "vanitygaps-0.8.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -3995,18 +4038,17 @@
   },
   "warpcursor": {
     "default": {
-      "main": "warpcursor.patch",
+      "main": null,
       "stable": "warpcursor.patch"
     },
     "description": "Warp cursor to the centre of newly focused clients.",
     "files": {
       "warpcursor.patch": {
         "applies": {
-          "main": true,
+          "main": false,
           "stable": true
         },
         "fuzzy": {
-          "main": true,
           "stable": true
         },
         "needsRequired": {},
@@ -4028,7 +4070,9 @@
           "main": true,
           "stable": true
         },
-        "fuzzy": {},
+        "fuzzy": {
+          "main": true
+        },
         "needsRequired": {},
         "pkgConfig": [],
         "target": "2025-03-26"
@@ -4039,7 +4083,7 @@
   "winview": {
     "default": {
       "main": "winview-20260927.patch",
-      "stable": "winview_dwl_08.patch"
+      "stable": "winview-20260927.patch"
     },
     "description": "Implements the function `winview` which switches the visible tags to the tags on which the current client is visible.",
     "files": {
@@ -4056,7 +4100,7 @@
       "winview-20260927.patch": {
         "applies": {
           "main": true,
-          "stable": false
+          "stable": true
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -4076,7 +4120,7 @@
       "winview_dwl_08.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -4109,26 +4153,24 @@
   "zerotag": {
     "default": {
       "main": null,
-      "stable": "zerotag.patch"
+      "stable": null
     },
     "description": null,
     "files": {
       "bar_zerotag.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
-        "needsRequired": {
-          "stable": true
-        },
+        "needsRequired": {},
         "pkgConfig": [],
         "target": null
       },
       "zerotag.patch": {
         "applies": {
           "main": false,
-          "stable": true
+          "stable": false
         },
         "fuzzy": {},
         "needsRequired": {},
@@ -4136,7 +4178,7 @@
         "target": "git branch"
       }
     },
-    "requires": "bar"
+    "requires": null
   },
   "zoomswap": {
     "default": {
